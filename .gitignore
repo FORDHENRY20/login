@@ -1,0 +1,65 @@
+#############################
+#      JAVA / MAVEN         #
+#############################
+target/
+*.class
+*.log
+*.ear
+*.war
+*.jar
+
+# Maven backups
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+#############################
+#         NETBEANS          #
+#############################
+nbproject/private/
+nbbuild/
+dist/
+build/
+nb-configuration.xml
+
+#############################
+#           IDEs            #
+#############################
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VSCode
+.vscode/
+
+#############################
+#   SISTEMA OPERATIVO       #
+#############################
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS / Linux
+.DS_Store
+*.swp
+
+#############################
+#  ARCHIVOS TEMPORALES      #
+#############################
+tmp/
+temp/
+out/
+
+#############################
+#   LIBRERÍAS / JARS        #
+#############################
+# Ignorar todos los jars dentro del proyecto
+src/main/webapp/WEB-INF/lib/
+
+# PERMITIR mantener un jar específico (ejemplo MySQL)
+# ¡Descomenta si quieres subir el driver!
+# !src/main/webapp/WEB-INF/lib/mysql-connector-j-8.0.33.jar
